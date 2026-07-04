@@ -11,7 +11,7 @@ print(total * 3)
 totalAmount = float(total) #camelCasing
 total_amount = totalAmount * 3 #snake casing
 
-# 1st_place = 1
+
 place_1 = 1
 
 
@@ -29,10 +29,6 @@ unit_price = 5
 
 # f-string
 # print(f"(fstring)total amount is {qty * unit_price}")
-
-
-
-
 
 
 username = " john doe "
